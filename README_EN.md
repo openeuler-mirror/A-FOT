@@ -5,6 +5,10 @@
 Automatic Feedback-Directed Optimization Tool (A-FOT) is a tool designed to enhance the usability of the automatic feedback-directed optimization (AutoFDO) feature of openEuler GCC.
 This tool enables the full AutoFDO workflow (including sampling, analysis, and optimization) with minimal configuration, streamlining the use of the AutoFDO feature and boosting the performance.
 
+## License
+
+The project uses [MulanPSL-2.0](LICENSE) by default. The standalone example [demo/sort/sort.c](demo/sort/sort.c) is licensed under GPL-2.0-only; see [demo/sort/COPYING](demo/sort/COPYING) for the full license text and the source file header for provenance. The top-level MulanPSL-2.0 license does not apply to this example file.
+
 ## Environment Dependencies
 
 1. Compiler: GCC for openEuler 12.3.1
