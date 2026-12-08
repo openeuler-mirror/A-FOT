@@ -4,6 +4,10 @@
 A-FOT(automatic feedback-directed optimization tool)是一款用于提升编译器openEuler GCC自动反馈优化特性易用性的工具。
 该工具的目标是让用户通过较少的配置即可自动完成反馈优化的相关步骤（包括采样、分析、优化等），降低自动反馈优化特性的使用难度，享受反馈优化带来的性能提升。
 
+#### 许可证
+
+项目默认采用 [MulanPSL-2.0](LICENSE)。独立示例 [demo/sort/sort.c](demo/sort/sort.c) 采用 GPL-2.0-only，其许可证全文见 [demo/sort/COPYING](demo/sort/COPYING)，来源信息见该文件头部。顶层 MulanPSL-2.0 许可证不适用于该示例文件。
+
 #### 环境依赖
 
 1.  编译器： GCC for openEuler 12.3.1

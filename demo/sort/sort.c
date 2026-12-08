@@ -1,3 +1,28 @@
+/* SPDX-License-Identifier: GPL-2.0-only */
+/*
+ * This example also appears in the GCC AutoFDO Tutorial:
+ * https://gcc.gnu.org/wiki/AutoFDO/Tutorial
+ *
+ * The identical example is published under GPL v2 in:
+ * https://github.com/VictorRodriguez/operating-systems-lecture
+ * Path: labs/gcc/perf_training/sanity.c
+ * Commit: cbcdb1b0586fb588e9cca7d1d0a02ab4be56ad8a
+ *
+ * This program is free software; you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation; version 2 of the License.
+ *
+ * This program is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+ * GNU General Public License for more details.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with this program. See COPYING in this directory.
+ *
+ * 2026-12-08: Added license and provenance notices.
+ */
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <sys/time.h>
